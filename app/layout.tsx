@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: "EcomSellerTool — AI-Powered Amazon Seller SaaS",
   description:
     "Scale your Amazon business with AI agents that automate listings, PPC, inventory, and analytics. The #1 SaaS tool for serious sellers.",
+  icons: {
+    icon: "https://ecomsellertool.com/icon.png?f82d1a92d645283b",
+  },
 };
 
 export default function RootLayout({
