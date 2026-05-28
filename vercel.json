@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/custom-amazon-sp-api-development",
+      "permanent": true
+    }
+  ]
+}
